@@ -13,6 +13,12 @@ pytest
 # run all tests + set state space dimension
 pytest --dim-state-space 1000
 
+# run all tests and set period length with
+pytest --period-length 5
+
+# run tests and set length of finite-time interval
+pytest ----interval-length 5
+
 # run all tests from test_tpt.py module
 pytest tests/test_tpt.py
 
