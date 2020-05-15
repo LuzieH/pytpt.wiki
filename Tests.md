@@ -24,4 +24,7 @@ pytest tests/test_stationary.py
 
 # run a specific test from the test_stationary.py module
 pytest tests/test_stationary.py::TestStationary::test_current
+
+# print test executing times
+pytest --durations=0
 ```
