@@ -27,4 +27,7 @@ pytest tests/test_stationary.py::TestStationary::test_current
 
 # print test executing times
 pytest --durations=0
+
+# print stdout in tests (disable all capturing)
+pytest -s
 ```
