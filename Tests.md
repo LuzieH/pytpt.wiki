@@ -19,9 +19,9 @@ pytest --period-length 5
 # run tests and set length of finite-time interval
 pytest ----interval-length 5
 
-# run all tests from test_tpt.py module
-pytest tests/test_tpt.py
+# run all tests from test_stationary.py module
+pytest tests/test_stationary.py
 
-# run a specific test from the test_tpt.py module
-pytest tests/test_tpt.py::TestStationary::test_current
+# run a specific test from the test_stationary.py module
+pytest tests/test_stationary.py::TestStationary::test_current
 ```
