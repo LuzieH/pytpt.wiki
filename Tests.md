@@ -12,6 +12,7 @@ pip install pytest
 
 # load test data
 pip install pytest-datadir
+```
 
 ## Useful commands
 ```
