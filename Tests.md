@@ -5,6 +5,14 @@
 * run the tests for different python versions: https://pypi.org/project/tox/
 * good practices: https://docs.pytest.org/en/latest/goodpractices.html#use-tox
 
+## To run tests
+```
+# install pytest
+pip install pytest
+
+# load test data
+pip install pytest-datadir
+
 ## Useful commands
 ```
 # run all tests
