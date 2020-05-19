@@ -34,6 +34,9 @@ pytest tests/test_stationary.py
 # run a specific test from the test_stationary.py module
 pytest tests/test_stationary.py::TestStationary::test_current
 
+# to test against the small network example
+pytest --small-network
+
 # print test executing times
 pytest --durations=0
 
