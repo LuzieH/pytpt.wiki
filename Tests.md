@@ -5,16 +5,37 @@
 * run the tests for different python versions: https://pypi.org/project/tox/
 * good practices: https://docs.pytest.org/en/latest/goodpractices.html#use-tox
 
+## To run tests
+```
+# install pytest
+pip install pytest
+
+# load test data
+pip install pytest-datadir
+```
+
 ## Useful commands
 ```
 # run all tests
 pytest
 
-# run all tests from test_example.py module
-pytest tests/test_example.py
+# run all tests + set state space dimension
+pytest --dim-state-space 1000
 
-# run a specific test from the test_example.py module
-pytest tests/test_example.py::TestClassExample::test_method_example
+# run all tests and set period length with
+pytest --period-length 5
+
+# run tests and set length of finite-time interval
+pytest ----interval-length 5
+
+# run all tests from test_stationary.py module
+pytest tests/test_stationary.py
+
+# run a specific test from the test_stationary.py module
+pytest tests/test_stationary.py::TestStationary::test_current
+
+# to test against the small network example
+pytest --small-network
 
 # print test executing times
 pytest --durations=0
